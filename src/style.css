@@ -1,0 +1,54 @@
+:root {
+  color: #f4f1ea;
+  background:
+    radial-gradient(circle at top, #4c5b7a 0%, transparent 35%),
+    linear-gradient(160deg, #15181f 0%, #0c0f14 100%);
+  font-family:
+    "SF Pro Display",
+    "Segoe UI",
+    sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.app {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  align-content: center;
+  padding: 24px;
+  text-align: center;
+}
+
+.hint {
+  margin: 0 0 20px;
+  color: #c7d2ea;
+  font-size: 18px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.display {
+  margin: 0;
+  max-width: min(92vw, 1200px);
+  color: #ffffff;
+  font-size: clamp(48px, 10vw, 140px);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  text-wrap: balance;
+}
+
+.meta {
+  margin: 24px 0 0;
+  min-height: 24px;
+  color: #9ba8c4;
+  font-size: clamp(14px, 2vw, 20px);
+}
